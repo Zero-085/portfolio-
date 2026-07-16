@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+
+  /* Custom palette matching Data Research Lab (Steins;Gate inspired) */
+  --color-lab-bg: #09090b;
+  --color-lab-card: #121214;
+  --color-lab-card-hover: #1c1c1f;
+  --color-lab-accent: #f59e0b; /* Amber */
+  --color-lab-accent-dim: #b45309;
+  --color-lab-green: #10b981; /* Muted green */
+  --color-lab-green-dim: #047857;
+  --color-lab-border: #27272a;
+  --color-lab-border-hover: #3f3f46;
+  --color-lab-text: #f4f4f5;
+  --color-lab-text-muted: #a1a1aa;
+}
+
+/* Custom Base Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-lab-bg);
+    color: var(--color-lab-text);
+  }
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-lab-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-lab-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-lab-accent);
+}
+
+/* Scientific Grid Background Grid Overlay */
+.grid-bg {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(63, 63, 70, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(63, 63, 70, 0.05) 1px, transparent 1px);
+}
+
+/* Cyberpunk terminal style subtle CRT glow scanlines */
+.scanline::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+  z-index: 10;
+  background-size: 100% 3px, 6px 100%;
+  pointer-events: none;
+}
+
+/* Glassmorphism panel styling */
+.glass-panel {
+  background: rgba(18, 18, 20, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-lab-border);
+}
+
+.glass-panel:hover {
+  border-color: var(--color-lab-border-hover);
+}

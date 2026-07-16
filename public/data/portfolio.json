@@ -1,0 +1,146 @@
+{
+    "personal": {
+        "name": "Himanshu Mishra",
+        "title": "Aspiring Data Analyst",
+        "tagline": "Transforming raw data into meaningful insights through analytics, visualization, and intelligent automation.",
+        "email": "himishra2903@gmail.com",
+        "phone": "+91 96519 07704",
+        "location": "Kanpur, Uttar Pradesh",
+        "linkedin": "https://www.linkedin.com/in/himanshumishra29/",
+        "github": "https://github.com/Zero-085",
+        "portfolioResume": "/resume/resume.pdf"
+    },
+    "about": {
+        "bio": "Final-year B.Tech Computer Science (AI & ML) student passionate about Data Analytics, Business Intelligence, and AI-powered analytical systems. I enjoy building end-to-end analytics pipelines that convert raw datasets into actionable insights."
+    },
+    "skills": {
+        "languages": [
+            "Python",
+            "SQL",
+            "Java",
+            "JavaScript"
+        ],
+        "analytics": [
+            "Pandas",
+            "NumPy",
+            "Power BI",
+            "Excel",
+            "Data Cleaning",
+            "Data Preprocessing",
+            "Exploratory Data Analysis",
+            "ETL",
+            "DAX"
+        ],
+        "frameworks": [
+            "FastAPI",
+            "React",
+            "Node.js",
+            "Express.js"
+        ],
+        "tools": [
+            "Git",
+            "GitHub",
+            "Jupyter Notebook",
+            "VS Code",
+            "MySQL"
+        ]
+    },
+    "featuredProjects": [
+        {
+            "title": "FinPulse",
+            "category": "Data Analytics",
+            "type": "Personal Finance Analytics Pipeline",
+            "featured": true,
+            "status": "Completed",
+            "github": "https://github.com/Zero-085/FinPulse",
+            "image": "/projects/FinPulse/dashboard.png",
+            "tech": [
+                "Python",
+                "MySQL",
+                "SQL",
+                "Power BI",
+                "DAX"
+            ],
+            "description": "An end-to-end personal finance analytics pipeline that transforms raw transaction data into actionable business insights using Python ETL, MySQL, SQL, and interactive Power BI dashboards.",
+            "problem": "Personal expense data is often scattered and difficult to analyze for spending patterns and financial decision-making.",
+            "solution": "Built a complete analytics pipeline that cleans, transforms, stores, and visualizes transaction data with KPI dashboards, trend analysis, and anomaly detection.",
+            "keyLearnings": [
+                "Designed an end-to-end ETL workflow.",
+                "Applied feature engineering for financial analytics.",
+                "Developed interactive Power BI dashboards using DAX."
+            ]
+        },
+        {
+            "title": "InsightPilot AI",
+            "category": "AI-Powered Analytics",
+            "type": "AI Analytics Platform",
+            "featured": true,
+            "status": "Completed",
+            "github": "https://github.com/Zero-085/insightpilot-ai",
+            "image": "/projects/InsightPilot/dashboard.png",
+            "tech": [
+                "Python",
+                "FastAPI",
+                "Google Gemini",
+                "Plotly"
+            ],
+            "description": "An AI-powered analytics application that automates data cleaning, exploratory analysis, visualization, and business insight generation through a multi-agent workflow.",
+            "problem": "Analyzing datasets manually is time-consuming and requires technical expertise.",
+            "solution": "Developed a multi-agent analytics platform that automates EDA, generates AI-powered insights, and creates interactive visualizations from uploaded datasets.",
+            "keyLearnings": [
+                "Designed a multi-agent AI architecture.",
+                "Integrated Google Gemini for analytical reasoning.",
+                "Built automated EDA and visualization workflows."
+            ]
+        },
+        {
+            "title": "ScreenSense",
+            "category": "Behaviour Analytics",
+            "type": "Statistical Behaviour Analysis",
+            "featured": true,
+            "status": "Completed",
+            "github": "https://github.com/Zero-085/screensense-behaviour-analytics",
+            "image": "/projects/ScreenSense/dashboard.png",
+            "tech": [
+                "Python",
+                "Pandas",
+                "NumPy",
+                "SciPy",
+                "Matplotlib"
+            ],
+            "description": "A statistical behaviour analytics project that segments smartphone users into behavioural personas and evaluates their relationship with digital wellbeing through hypothesis testing.",
+            "problem": "Determine whether smartphone engagement patterns provide better context for digital wellbeing than daily screen time alone.",
+            "solution": "Performed data preprocessing, feature engineering, persona segmentation, and statistical validation using Kruskal-Wallis and Chi-square tests.",
+            "keyLearnings": [
+                "Applied statistical hypothesis testing.",
+                "Built rule-based behavioural segmentation.",
+                "Validated analytical findings with non-parametric statistical methods."
+            ]
+        },
+        {
+            "title": "Superstore Sales & Profit Analysis",
+            "category": "Business Intelligence",
+            "type": "Power BI Dashboard",
+            "featured": true,
+            "status": "Completed",
+            "github": "https://github.com/Zero-085/superstore-sales-profit-analysis",
+            "image": "/projects/Superstore/dashboard.png",
+            "tech": [
+                "Power BI",
+                "DAX",
+                "Excel"
+            ],
+            "description": "An interactive Power BI dashboard that analyzes sales, profitability, customer segments, and regional performance to support business decision-making.",
+            "problem": "Business stakeholders require a clear view of sales performance, profitability, and regional trends.",
+            "solution": "Built an interactive dashboard with KPIs, regional analysis, category insights, and profit trends using Power BI and DAX.",
+            "keyLearnings": [
+                "Designed business-focused KPI dashboards.",
+                "Applied DAX for analytical calculations.",
+                "Improved data storytelling through interactive visualizations."
+            ]
+        }
+    ],
+    "certifications": {
+        "file": "/certificates/My_Certificates.pdf"
+    }
+}
