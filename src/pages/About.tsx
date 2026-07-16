@@ -96,7 +96,7 @@ export const About: React.FC = () => {
       {/* Skills Section */}
       <div className="border-t border-zinc-900 pt-16">
         <SectionTitle
-          title="Technical Toolkit"
+          title="Analysis Stack"
           subtitle="A comprehensive list of analytical libraries, database systems, and development tooling."
         />
         <Skills />

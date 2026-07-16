@@ -11,7 +11,7 @@ export const SectionTitle: React.FC<SectionTitleProps> = ({ title, subtitle }) =
     <div className="mb-12">
       <div className="flex items-center gap-3">
         <span className="font-mono text-xs text-amber-500 font-semibold tracking-widest uppercase">
-          [ sys_query: {title.toLowerCase().replace(/\s+/g, '_')} ]
+          [ query_ref: {title.toLowerCase().replace(/\s+/g, '_')} ]
         </span>
         <div className="h-[1px] flex-1 bg-zinc-800" />
       </div>

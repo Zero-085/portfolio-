@@ -29,14 +29,14 @@ export const Home: React.FC = () => {
         <section id="featured-projects" className="scroll-mt-20">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <SectionTitle 
-              title="Featured Research" 
+              title="Research Logs" 
               subtitle="Selected data analysis, statistical research, and machine learning pipelines."
             />
             <div className="shrink-0 mb-12">
               <Link to="/projects">
                 <Button variant="outline" size="sm" className="w-full sm:w-auto">
-                  View All Projects.log
-                  <ArrowRight className="w-4 h-4 ml-1" />
+                  View Research Archive
+                  <ArrowRight className="w-4 h-4 ml-1.5" />
                 </Button>
               </Link>
             </div>

@@ -36,7 +36,7 @@ export const Projects: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-24">
       <SectionTitle
-        title="Research Experiments"
+        title="Research Archive"
         subtitle="Explore my interactive dashboards, ETL data pipelines, behavior metrics analysis, and AI analytics workflows."
       />
 

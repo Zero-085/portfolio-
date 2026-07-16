@@ -8,10 +8,10 @@ export const Navbar: React.FC = () => {
   const { personal } = usePortfolio();
 
   const navLinks = [
-    { name: 'Home', path: '/' },
-    { name: 'Projects', path: '/projects' },
-    { name: 'Certificates', path: '/certificates' },
-    { name: 'About', path: '/about' },
+    { name: 'Overview', path: '/' },
+    { name: 'Research', path: '/projects' },
+    { name: 'Archive', path: '/certificates' },
+    { name: 'Profile', path: '/about' },
     { name: 'Contact', path: '/contact' },
   ];
 
