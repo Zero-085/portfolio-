@@ -8,7 +8,10 @@
         "location": "Kanpur, Uttar Pradesh",
         "linkedin": "https://www.linkedin.com/in/himanshumishra29/",
         "github": "https://github.com/Zero-085",
-        "portfolioResume": "/resume/resume.pdf"
+        "portfolioResume": "/resume/resume.pdf",
+        "publicRepositories": 17,
+        "dsaSolved": "150+",
+        "certificationsCount": 5
     },
     "about": {
         "bio": "Final-year B.Tech Computer Science (AI & ML) student passionate about Data Analytics, Business Intelligence, and AI-powered analytical systems. I enjoy building end-to-end analytics pipelines that convert raw datasets into actionable insights."

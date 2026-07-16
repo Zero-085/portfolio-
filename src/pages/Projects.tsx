@@ -2,13 +2,10 @@ import React, { useState, useMemo } from 'react';
 import { Search, SlidersHorizontal, AlertCircle } from 'lucide-react';
 import { SectionTitle } from '../components/SectionTitle';
 import { ProjectCard } from '../components/ProjectCard';
-import { ProjectDetailsModal } from '../components/ProjectDetailsModal';
 import { usePortfolio } from '../data/portfolioData';
-import type { Project } from '../data/portfolioData';
 
 export const Projects: React.FC = () => {
   const { featuredProjects } = usePortfolio();
-  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('All');
 
@@ -34,10 +31,10 @@ export const Projects: React.FC = () => {
   }, [featuredProjects, activeCategory, searchQuery]);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-24">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pb-24 font-sans">
       <SectionTitle
-        title="Research Archive"
-        subtitle="Explore my interactive dashboards, ETL data pipelines, behavior metrics analysis, and AI analytics workflows."
+        title="All Projects"
+        subtitle="Explore my interactive dashboards, ETL pipelines, behavioral analytics models, and visual insights."
       />
 
       {/* Filters & Search Toolbar */}
@@ -47,7 +44,7 @@ export const Projects: React.FC = () => {
           <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-zinc-500" />
           <input
             type="text"
-            placeholder="Search experiments by title, tech, or bio..."
+            placeholder="Search projects by title, tech, or overview..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             className="w-full pl-10 pr-4 py-2.5 rounded-lg border border-zinc-800 bg-zinc-950/50 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-amber-500 transition-colors font-sans"
@@ -79,30 +76,19 @@ export const Projects: React.FC = () => {
       {filteredProjects.length > 0 ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredProjects.map((project) => (
-            <ProjectCard
-              key={project.title}
-              project={project}
-              onOpenDetails={() => setSelectedProject(project)}
-            />
+            <ProjectCard key={project.title} project={project} />
           ))}
         </div>
       ) : (
         /* Empty State */
-        <div className="glass-panel text-center py-16 rounded-xl border border-zinc-800 bg-zinc-900/10">
-          <AlertCircle className="w-12 h-12 text-zinc-600 mx-auto mb-4" />
-          <h4 className="text-lg font-bold text-zinc-300">No experiments match query</h4>
+        <div className="glass-panel text-center py-16 rounded-xl border border-zinc-900 bg-zinc-900/10">
+          <AlertCircle className="w-12 h-12 text-zinc-650 mx-auto mb-4" />
+          <h4 className="text-lg font-bold text-zinc-300">No projects match query</h4>
           <p className="text-zinc-500 text-xs font-mono mt-1">
             query_status // 0_results_returned
           </p>
         </div>
       )}
-
-      {/* Details Modal */}
-      <ProjectDetailsModal
-        project={selectedProject}
-        isOpen={selectedProject !== null}
-        onClose={() => setSelectedProject(null)}
-      />
     </div>
   );
 };

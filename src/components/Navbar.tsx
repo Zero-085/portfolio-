@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { Menu, X, FileText, Binary } from 'lucide-react';
+import { Menu, X, FileText, Database } from 'lucide-react';
 import { usePortfolio } from '../data/portfolioData';
 
 export const Navbar: React.FC = () => {
@@ -9,9 +9,9 @@ export const Navbar: React.FC = () => {
 
   const navLinks = [
     { name: 'Overview', path: '/' },
-    { name: 'Research', path: '/projects' },
-    { name: 'Archive', path: '/certificates' },
-    { name: 'Profile', path: '/about' },
+    { name: 'Projects', path: '/projects' },
+    { name: 'Certificates', path: '/certificates' },
+    { name: 'About', path: '/about' },
     { name: 'Contact', path: '/contact' },
   ];
 
@@ -23,17 +23,16 @@ export const Navbar: React.FC = () => {
     }`;
 
   return (
-    <nav className="sticky top-0 z-50 glass-panel border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-md">
+    <nav className="sticky top-0 z-50 glass-panel border-b border-zinc-900 bg-zinc-950/80 backdrop-blur-md">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo / Brand */}
-          <NavLink to="/" className="flex items-center gap-2 group">
-            <div className="w-8 h-8 rounded-lg bg-zinc-900 border border-zinc-800 flex items-center justify-center group-hover:border-amber-500 transition-colors">
-              <Binary className="w-4.5 h-4.5 text-amber-500" />
+          <NavLink to="/" className="flex items-center gap-2.5 group">
+            <div className="w-7.5 h-7.5 rounded-lg bg-zinc-900/60 border border-zinc-800 flex items-center justify-center group-hover:border-amber-500 transition-colors">
+              <Database className="w-4 h-4 text-amber-500" />
             </div>
-            <span className="font-mono text-sm font-bold tracking-tight text-zinc-100 group-hover:text-amber-500 transition-colors">
-              {personal.name.toUpperCase()}
-              <span className="text-amber-500 font-mono text-xs">.log</span>
+            <span className="font-sans text-sm font-bold tracking-wider text-zinc-100 uppercase group-hover:text-amber-500 transition-colors">
+              {personal.name}
             </span>
           </NavLink>
 
@@ -59,10 +58,10 @@ export const Navbar: React.FC = () => {
               href={personal.portfolioResume}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-mono font-medium rounded-lg border border-amber-500/30 text-amber-500 hover:bg-amber-500 hover:text-zinc-950 transition-all duration-300 shadow-[0_0_15px_rgba(245,158,11,0.05)] hover:shadow-[0_0_20px_rgba(245,158,11,0.2)]"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-lg border border-zinc-800 hover:border-amber-500 hover:bg-amber-500 hover:text-zinc-950 text-zinc-300 transition-all duration-300 shadow-sm"
             >
               <FileText className="w-3.5 h-3.5" />
-              RESUME.pdf
+              Resume
             </a>
           </div>
 
@@ -81,7 +80,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden border-b border-zinc-800 bg-zinc-950/95 transition-all">
+        <div className="md:hidden border-b border-zinc-900 bg-zinc-950/95 transition-all">
           <div className="px-2 pt-2 pb-4 space-y-1 sm:px-3">
             {navLinks.map((link) => (
               <NavLink
@@ -105,10 +104,10 @@ export const Navbar: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsOpen(false)}
-                className="flex items-center justify-center gap-2 w-full py-2.5 text-sm font-mono font-medium rounded-lg border border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-zinc-950 transition-all duration-300"
+                className="flex items-center justify-center gap-2 w-full py-2.5 text-sm font-semibold rounded-lg border border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-zinc-950 transition-all duration-300"
               >
                 <FileText className="w-4 h-4" />
-                RESUME.pdf
+                Resume
               </a>
             </div>
           </div>
